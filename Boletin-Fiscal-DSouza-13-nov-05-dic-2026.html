@@ -338,6 +338,9 @@ table.comparativa tbody tr:last-child td, table.comparativa tbody tr:last-child 
 .fuentes{color:var(--tinta-500);}
 .cifra .valor{overflow-wrap:anywhere;}
 .marca-caja .bajada{font-size:.9rem;}
+/* Texto corrido justificado con división silábica (es-MX); títulos, tablas, cifras, checklist y CTA quedan alineados como estaban */
+main .seccion p, .callout p, .tarjeta li, .faq .cuerpo li, .resumen li > span, .semaforo .texto, .pie .legal{text-align:justify; -webkit-hyphens:auto; hyphens:auto; hyphenate-limit-chars:7 3 3;}
+main .seccion p.eyebrow, main .seccion p.prioridad, main .seccion p.marcador, main .seccion .cta-bloque p{text-align:inherit; -webkit-hyphens:manual; hyphens:manual;}
 </style>
 </head>
 <body>
